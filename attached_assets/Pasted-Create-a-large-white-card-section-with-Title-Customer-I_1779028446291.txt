@@ -1,0 +1,190 @@
+Create a large white card section with:
+Title:
+Customer Information
+
+Fields:
+
+Phone Number *
+Customer Name *
+Email Address
+Checkbox:
+Customer has GST number
+Job Date *
+How did you hear about us? *
+
+Design:
+
+2-column responsive grid
+Smooth focus effects
+Rounded inputs
+Light borders
+Premium CRM styling
+
+Dropdown options:
+
+Instagram
+Facebook
+Google
+Referral
+Walk-in
+Advertisement
+VEHICLE INFORMATION CARD
+
+Section Title:
+Vehicle Information
+
+Fields:
+
+Make *
+Model *
+Year (Optional)
+License Plate *
+Vehicle Type *
+
+Vehicle Type dropdown:
+
+Sedan
+SUV
+Hatchback
+Bike
+Luxury
+EV
+
+Use same premium card styling.
+
+SERVICES SECTION
+
+Create accordion-style expandable sections:
+
+Services
+PPF (Paint Protection Film)
+Accessories
+
+Accordion Requirements:
+
+Smooth open/close animation
+Right-side arrow rotation
+White card background
+Hover effect
+Minimal premium UI
+SERVICES ACCORDION CONTENT
+
+Inside Services accordion:
+
+Search services input
+Service category chips
+Service cards with:
+Service Name
+Duration
+Price (₹)
+Add button
+
+Example services:
+
+Car Wash
+Ceramic Coating
+Interior Cleaning
+Denting & Painting
+Engine Service
+PPF SECTION
+
+Inside PPF accordion:
+
+Full Body PPF
+Front PPF
+Matte PPF
+Gloss PPF
+
+Each card should show:
+
+Package Name
+Warranty
+Price ₹
+Select button
+ACCESSORIES SECTION
+
+Inside Accessories accordion:
+
+Seat Covers
+Android Screen
+Alloy Wheels
+Ambient Lights
+Reverse Camera
+
+Use clean selectable cards.
+
+PRICING SECTION
+
+Create a pricing card with:
+Fields:
+
+Labor Charge (₹)
+Discount (₹)
+GST (%)
+
+Below add:
+Service Notes textarea
+
+Textarea placeholder:
+Additional notes for the invoice...
+
+ESTIMATED PRICING SUMMARY
+
+Create invoice-style summary section:
+
+Subtotal
+GST Amount
+Discount
+Total Estimated Cost
+
+Design:
+
+White card
+Clean divider lines
+Large red total amount
+₹ symbol everywhere
+Auto-updating calculation using frontend state
+BOTTOM ACTION BUTTONS
+
+Right aligned buttons:
+
+Cancel
+Create Job Card
+
+Button Design:
+
+Create button in red
+Cancel button white with border
+Hover animations
+Rounded corners
+FUNCTIONAL REQUIREMENTS
+Use React state management
+Store selected services dynamically
+Auto-calculate totals
+Maintain selected services list
+Fully componentized structure
+
+Create reusable components:
+
+JobCardForm
+CustomerInfoSection
+VehicleInfoSection
+AccordionSection
+PricingSummary
+ServiceCard
+FUTURE BACKEND READY STRUCTURE
+
+Prepare structure for future:
+
+FastAPI integration
+Axios API service
+MySQL database
+
+For now:
+
+Use mock JSON data
+Keep frontend dynamic
+UI should remain same after database integration later
+
+Goal:
+Build a production-quality automobile service job card UI for SNS Automotive with premium modern CRM styling similar to enterprise automobile workshop management systems.
