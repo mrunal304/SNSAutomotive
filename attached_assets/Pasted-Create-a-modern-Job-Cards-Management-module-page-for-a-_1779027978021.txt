@@ -1,0 +1,237 @@
+Create a modern "Job Cards Management" module page for a web-based Automobile CRM software named "SNS Automotive".
+
+Tech Stack:
+- React.js
+- Tailwind CSS
+- FastAPI backend ready
+- Responsive web application
+
+Design Style:
+- Modern SaaS CRM dashboard
+- White cards
+- Light gray background
+- Red primary theme
+- Rounded corners
+- Soft shadows
+- Professional enterprise UI
+
+IMPORTANT:
+Build everything dynamically using reusable components and mock JSON data.
+Later the mock data will be replaced with MySQL database data through FastAPI APIs without changing the UI design.
+
+Keep the existing:
+- Sidebar
+- Navbar
+- Layout structure
+
+unchanged.
+
+---------------------------------------------------
+JOB CARDS PAGE REQUIREMENTS
+---------------------------------------------------
+
+Header Section:
+Title:
+"Job Cards"
+
+Subtitle:
+"Manage and track all service jobs"
+
+Top Right Button:
+"+ New Job Card"
+
+Primary button color:
+Red
+
+---------------------------------------------------
+FILTERS & SEARCH SECTION
+---------------------------------------------------
+
+Create a top filter section containing:
+
+1. Search Input
+Placeholder:
+"Search by job #, customer, vehicle..."
+
+2. Date Filter Inputs
+- Start Date picker
+- End Date picker
+
+3. Status Filter Tabs:
+- All Jobs
+- Pending
+- In Progress
+- Completed
+- Cancelled
+
+Each tab should display dynamic count badges.
+
+Active tab should have:
+- white background
+- dark border
+- clean modern style
+
+---------------------------------------------------
+JOB CARD GRID SECTION
+---------------------------------------------------
+
+Display all job cards in responsive grid layout.
+
+Desktop:
+3 cards per row
+
+Tablet:
+2 cards per row
+
+Mobile:
+1 card per row
+
+---------------------------------------------------
+EACH JOB CARD SHOULD CONTAIN
+---------------------------------------------------
+
+TOP SECTION:
+- Job Card Number
+Example:
+"JC-2026-216"
+
+- Status Badge
+Example:
+Completed
+
+Badge Colors:
+- Completed → green
+- Pending → yellow
+- In Progress → blue
+- Cancelled → red
+
+- Date with calendar icon
+
+- Vehicle Category Badge
+Examples:
+- Hatchback
+- SUV / MPV
+- Sedan
+
+---------------------------------------------------
+MIDDLE SECTION
+---------------------------------------------------
+
+1. Customer Details
+- customer avatar icon
+- customer name
+- phone number
+
+2. Vehicle Details
+- vehicle icon
+- vehicle model
+- registration number
+
+3. Service Details
+- service icon
+- service name
+- additional items text
+
+---------------------------------------------------
+BOTTOM SECTION
+---------------------------------------------------
+
+Left Side:
+Estimated Cost
+Example:
+₹1,700
+
+Right Side:
+Technician Assignment
+Example:
+Unassigned
+
+---------------------------------------------------
+ACTION BUTTONS
+---------------------------------------------------
+
+At bottom of card:
+
+1. View Details
+Outlined button
+
+2. Edit Job Card
+Primary red button
+
+Add hover effects.
+
+---------------------------------------------------
+NEW JOB CARD MODAL
+---------------------------------------------------
+
+When clicking:
+"+ New Job Card"
+
+Open centered modal popup.
+
+Modal Fields:
+- Customer Name
+- Phone Number
+- Vehicle Type
+- Vehicle Model
+- Vehicle Number
+- Service Type
+- Estimated Cost
+- Technician
+- Notes
+- Status dropdown
+
+Buttons:
+- Save Job Card
+- Cancel
+
+---------------------------------------------------
+FUNCTIONAL REQUIREMENTS
+---------------------------------------------------
+
+Use:
+- React state management
+- Axios API calls
+- Dynamic rendering using .map()
+
+Features:
+- Search functionality
+- Status filtering
+- Date filtering
+- Responsive layout
+- Modal open/close
+- Form validation
+
+---------------------------------------------------
+BACKEND PREPARATION
+---------------------------------------------------
+
+Prepare FastAPI API integration structure for:
+
+GET /jobcards
+POST /jobcards
+PUT /jobcards/:id
+DELETE /jobcards/:id
+
+Use mock JSON data for now.
+
+---------------------------------------------------
+IMPORTANT DEVELOPMENT REQUIREMENT
+---------------------------------------------------
+
+The UI must remain exactly the same later when:
+- MySQL database is connected
+- real records replace temp data
+
+Do NOT hardcode job cards.
+
+Use:
+- reusable card components
+- dynamic API-driven rendering
+- scalable architecture
+
+---------------------------------------------------
+DESIGN GOAL
+---------------------------------------------------
+
+A production-level automobile CRM Job Cards management page similar to enterprise workshop/service center software.
