@@ -71,8 +71,8 @@ export default function Dashboard() {
       {/* Welcome */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-6 gap-3">
         <div>
-          <h1 className="text-xl font-bold text-gray-900">Good morning, Admin</h1>
-          <p className="text-sm text-gray-500 mt-0.5">Here's what's happening at SNS Automotive today</p>
+          <h1 className="text-xl font-bold text-gray-900">Dashboard Overview</h1>
+          <p className="text-sm text-gray-500 mt-0.5">Welcome back, here's what's happening at SNS Automotive today.</p>
         </div>
         <Link to="/add-job" className="btn-primary flex items-center gap-2 self-start sm:self-auto">
           <Plus size={15} /> New Job Card
