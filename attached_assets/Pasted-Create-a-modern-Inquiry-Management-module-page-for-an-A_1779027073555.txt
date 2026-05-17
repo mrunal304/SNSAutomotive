@@ -1,0 +1,130 @@
+Create a modern "Inquiry Management" module page for an Automobile CRM web application named "SNS Automotive".
+
+Tech Stack:
+- React.js
+- Tailwind CSS
+- FastAPI backend integration ready
+- Responsive web design
+
+Design Style:
+- Clean modern SaaS dashboard UI
+- White cards
+- Light gray background
+- Red primary theme (#ef4444 / rose-red)
+- Rounded corners
+- Soft shadows
+- Professional spacing and typography
+
+Page Layout:
+Keep the existing CRM sidebar and top navbar layout unchanged.
+
+Inquiry Page Requirements:
+
+Header Section:
+- Title: "Inquiries"
+- Subtitle: "Manage service and product inquiries from potential customers"
+
+Top Controls Section:
+1. Search input with search icon
+   Placeholder:
+   "Search..."
+
+2. Three filter dropdowns:
+   - All Services
+   - All Status
+   - All Priority
+
+3. Red primary button:
+   "+ Add Inquiry"
+
+Inquiry Cards Section:
+Display inquiry records inside white rounded cards.
+
+Each inquiry card should contain:
+
+LEFT SECTION:
+- Customer Name
+- Phone Number with phone icon
+- Email Address with mail icon
+- Special Notes section
+
+RIGHT SECTION:
+- Inquiry ID
+- Date
+- Status badge:
+  "INQUIRED"
+
+- Priority badge:
+  HIGH → red badge
+  MEDIUM → yellow badge
+  LOW → green badge
+
+Action Buttons:
+- VIEW (blue button)
+- SEND (green button)
+- DELETE (red button)
+
+Card Design:
+- Responsive flex/grid layout
+- Clean spacing
+- Hover shadow effect
+- Soft border
+- Professional typography
+
+Add Inquiry Modal Requirements:
+
+When clicking "+ Add Inquiry":
+Open centered modal popup with dark overlay background.
+
+Modal Content:
+Title:
+"Inquiry"
+
+Subtitle:
+"Create a new inquiry for a customer"
+
+Form Fields:
+1. Customer Name *
+2. Phone Number *
+3. Email Address (optional)
+4. Priority dropdown
+   Options:
+   - High
+   - Medium
+   - Low
+
+5. Notes textarea
+
+Buttons:
+- Save Inquiry (red primary button)
+- Cancel (secondary outlined button)
+
+Modal Design:
+- Rounded corners
+- White background
+- Soft shadow
+- Smooth open animation
+- Close icon at top-right
+
+Functional Requirements:
+- Form validation
+- Controlled React form inputs
+- Modal open/close state
+- Dynamic inquiry list using mock JSON data
+- Filter and search functionality
+- Responsive mobile layout
+
+Backend Preparation:
+Prepare Axios API structure for:
+- GET /inquiries
+- POST /inquiries
+- DELETE /inquiries/:id
+- PUT /inquiries/:id
+
+Use mock JSON data for now.
+
+Generate:
+- Reusable React components
+- Clean folder structure
+- Tailwind styling
+- Professional enterprise CRM appearance
