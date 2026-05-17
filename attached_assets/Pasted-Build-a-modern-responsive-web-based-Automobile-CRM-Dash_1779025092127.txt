@@ -1,0 +1,135 @@
+Build a modern responsive web-based Automobile CRM/Dashboard software named "SNS Automotive".
+
+Tech Stack:
+- Frontend: React.js + Tailwind CSS
+- Backend: Python FastAPI
+- Database: MySQL (database connection will be added later, so create reusable API structure and mock JSON data for now)
+
+Project Requirements:
+Create a professional automobile service center CRM dashboard UI similar to modern SaaS admin panels.
+
+Brand Name:
+Replace all references of "Auto Gamma" with:
+SNS Automotive
+
+Frontend Requirements:
+- Use React functional components
+- Use React Router for navigation
+- Use Tailwind CSS for styling
+- Clean modern UI with soft shadows and rounded cards
+- Fully responsive layout
+- Sidebar navigation fixed on left
+- Top navbar/header fixed
+- Dashboard content scrollable
+- Use icons from lucide-react or react-icons
+
+Sidebar Menu Items:
+- Dashboard
+- Inquiry
+- Job Cards
+- Add Job
+- Customers
+- Invoice
+- Technicians
+- Appointment
+- Tickets
+- Old Customers
+- Masters
+- Vendor Management
+- Expenses
+- Analytics
+- Warranty
+- Settings
+
+Dashboard UI Requirements:
+1. Top Navbar:
+   - SNS Automotive logo/text
+   - Notification icon
+   - Calendar icon
+   - Admin profile section
+
+2. Dashboard Overview Section:
+   - Welcome message
+   - Today's date card
+
+3. Statistics Cards:
+   - Inquiries Today
+   - Balance Amount
+   - Active Jobs
+   - Completed Services
+
+4. Balance Accounts Section:
+   - Search bar
+   - Filter dropdown
+   - Customer list cards
+   - Show:
+     - customer name
+     - phone number
+     - invoice count
+     - pending amount
+
+5. Design Theme:
+   - Primary color: Red (#e11d48 style)
+   - Background: Light gray
+   - Cards: White
+   - Rounded corners
+   - Minimal professional design
+   - Hover effects on sidebar items and cards
+
+Backend Requirements:
+Create FastAPI backend with modular structure.
+
+Required API routes:
+- /dashboard/stats
+- /customers
+- /invoices
+- /appointments
+- /technicians
+- /jobcards
+
+Use:
+- FastAPI
+- Pydantic schemas
+- CORS middleware
+- Mock data for now
+
+Project Structure:
+frontend/
+  src/
+    components/
+    pages/
+    layout/
+    services/
+
+backend/
+  app/
+    routers/
+    models/
+    schemas/
+    services/
+
+Features:
+- Sidebar navigation working
+- Dashboard cards dynamic using API
+- API integration using Axios
+- Responsive mobile sidebar toggle
+- Loading states
+- Reusable components
+
+Extra Instructions:
+- Generate clean production-style code
+- Create reusable React components
+- Keep backend scalable for future MySQL integration
+- Add comments where necessary
+- Use professional spacing and typography
+- Create modern admin dashboard feel similar to enterprise CRM systems
+
+Also generate:
+- package.json
+- requirements.txt
+- API integration setup
+- sample mock JSON data
+- startup instructions
+
+Goal:
+A modern automobile CRM web app MVP for service centers/workshops using React + FastAPI.
